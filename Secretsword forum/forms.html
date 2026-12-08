@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>формы</title>
+</head>
+<body>
+    <header>
+        <center><h1>Secretswords</h1></center>
+        <center><h2>тут можно оставить свою форму на сообщение на форуме
+        </h2></center>
+    </header>
+    <nav>
+         <label for="navigation">Навигация по страницам сайта</label>
+            <ul class="nav-menu">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">О нас</a></li>
+    <li><a href="contacts.html">Контакты</a></li>
+    <li><a href="gallery.html">Галерея</a></li>
+    <li><a href="forms.html">Вход / Регистрация и Темы</a></li>
+    <li><a href="profile.html">Мой аккаунт</a></li>
+</ul>
+
+    </nav>
+    <main>
+        <fieldset> 
+            <legend>Вход в аккаунт</legend>
+        <div class="form-block">
+    <form action="profile.html">
+        <label>Ваш Никнейм:</label>
+        <input type="text" placeholder="Введите никнейм" required><br><br>
+
+        <label>Пароль:</label>
+        <input type="password" placeholder="Введите пароль" required><br><br>
+
+        <button type="submit">Войти в аккаунт</button>
+    </form>
+</div></fieldset>
+        <form action="#form" method="post">
+            <fieldset>
+                <legend>Регистрация в аккаунт</legend>
+                <label for="name" id="nickname">Ваше имя</label><br>
+                <input type="text" id="nickname" name="nickname" placeholder="Никнейм">
+                <br><br>
+                <label for="password">Придумайте пароль</label><br>
+                <input type="password" required id="password" name="password" minlength="8" maxlength="20" placeholder="Минимум 8 символов"><br><br>
+                <label for="age">Возраст</label><br>
+                <input type="number" id="age" name="age" min="14" max="100" required placeholder="14-100"><br><br>
+                <button type="submit">Сохранить</button>
+                <button type="reset">Очистить форму</button>
+            </fieldset>
+            <fieldset>
+                <legend>Форма на сообщение</legend>
+                <label for="start">Заполните поля</label><br><br>
+                <label for="username">Ваш Никнейм</label>
+                <input type="text" placeholder="Ваш Никнейм" required id="Name" name="name"><br><br>
+                <label for="message">Ваше сообщение</label>
+                <input type="text" placeholder="Ваше сообщение" required id="message" name="message"><br><br>
+                <label for="username">Ваш email для вопросов</label>
+                <input type="text" placeholder="Ваш email для вопросов" required id="email" name="email"><br><br>
+                <label for="service">Тема сообщения</label><br>
+                <select name="service" id="service" required>
+                    <option value="">\/--Выберите тему--\/</option>
+                    <option value="techblog">Техноблог</option>
+                    <option value="tech reviews">Обзоры на технику</option>
+                    <option value="tech help">Помощь по технике</option>
+                    <option value="tech flash">Прошивка техники</option>
+                </select><br><br>
+                <label for="Прикрепить ваш файл к вашему сообщению">Прикрепить ваш файл к сообщению</label>
+                <input type="file" id="file" name="files"><strong>Прикрепить ваш файл к вашему сообщению</strong><br><br>
+                <input type="checkbox" id="check public" name="check public"><strong>публичное сообщение</strong><br><br>
+                <input type="checkbox" id="personal data" name="personal data">
+               Я согласен с <a href="#" target="_blank">условиями обработки персональных данных</a>
+               
+                <label for="birthdate">Дата рождения</label><br><br>
+                <input type="date" id="data birthdate" name="birthdate" required><br><br>
+                <label>Пол</label><br><br>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="">Мужской</label>
+                <br><br>
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female">Женский</label>
+                <br><br>
+                <button type="submit" id="send">Отправить</button>
+                <button type="reset">Очистить форму</button>
+                
+
+            </fieldset>
+            <fieldset>
+                <legend>Контактная информация для модерации</legend>
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                <br><br>
+                <label for="phone">Номер телефона</label><br>
+                <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" pattern="\+7\s\(\d{3}\)\s\d{3}-\d{2}-\d{2}" required>
+                <br><br>
+                <label for="comment">Комментарий для модерации</label><br>
+                <textarea name="comment" id="comment" rows="5" cols="50" placeholder="Ваш Комментарий"></textarea><br>
+                <button type="submit">Отправить</button>
+                <button type="reset">Очистить форму</button>
+            </fieldset>
+            
+        </form>
+    </main>
+     <footer>
+    <center> © 2026 Маркин Кирилл Форум "Secretswords" ©</center>
+    </footer>
+</body>
+</html>

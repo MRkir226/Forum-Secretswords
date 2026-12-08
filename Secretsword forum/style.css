@@ -1,0 +1,37 @@
+/* Аккуратные рамки для блоков профиля и входа */
+.form-block, .profile-card, .user-topics {
+    border: 1px solid #888;
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+/* Поля ввода друг под другом */
+input[type="text"], input[type="password"], select, textarea {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #999;
+}
+
+/* Кнопки */
+button, .btn {
+    background-color: #2b587a;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn-exit {
+    background-color: #a33;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    margin-left: 10px;
+}
