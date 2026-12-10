@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>формы</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -34,7 +35,7 @@
         <label>Пароль:</label>
         <input type="password" placeholder="Введите пароль" required><br><br>
 
-        <button type="submit">Войти в аккаунт</button>
+        <button type="submit" class="btn btn-primary">Войти в аккаунт</button>
     </form>
 </div></fieldset>
         <form action="#form" method="post">
@@ -47,8 +48,8 @@
                 <input type="password" required id="password" name="password" minlength="8" maxlength="20" placeholder="Минимум 8 символов"><br><br>
                 <label for="age">Возраст</label><br>
                 <input type="number" id="age" name="age" min="14" max="100" required placeholder="14-100"><br><br>
-                <button type="submit">Сохранить</button>
-                <button type="reset">Очистить форму</button>
+                <button type="submit" class="btn btn-primary">Сохранить</button>
+                <button type="reset" class="btn btn-secondary">Очистить форму</button>
             </fieldset>
             <fieldset>
                 <legend>Форма на сообщение</legend>
@@ -82,8 +83,8 @@
                 <input type="radio" id="female" name="gender" value="female" required>
                 <label for="female">Женский</label>
                 <br><br>
-                <button type="submit" id="send">Отправить</button>
-                <button type="reset">Очистить форму</button>
+                <button type="submit" id="send" class="btn btn-primary">Отправить</button>
+                <button type="reset" class="btn btn-secondary">Очистить форму</button>
                 
 
             </fieldset>
@@ -97,8 +98,8 @@
                 <br><br>
                 <label for="comment">Комментарий для модерации</label><br>
                 <textarea name="comment" id="comment" rows="5" cols="50" placeholder="Ваш Комментарий"></textarea><br>
-                <button type="submit">Отправить</button>
-                <button type="reset">Очистить форму</button>
+                <button type="submit" class="btn btn-primary">Отправить</button>
+                <button type="reset" class="btn btn-secondary">Очистить форму</button>
             </fieldset>
             
         </form>

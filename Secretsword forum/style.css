@@ -1,37 +1,88 @@
-/* Аккуратные рамки для блоков профиля и входа */
-.form-block, .profile-card, .user-topics {
-    border: 1px solid #888;
-    background-color: #f9f9f9;
-    padding: 15px;
-    margin: 15px 0;
-    border-radius: 5px;
+h1 {
+    color: cadetblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
 }
 
-/* Поля ввода друг под другом */
-input[type="text"], input[type="password"], select, textarea {
-    display: block;
-    width: 100%;
-    max-width: 400px;
-    padding: 8px;
-    margin: 5px 0 15px 0;
-    border: 1px solid #999;
+h2 {
+    color: darkgray;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+h3 {
+    color: #3498db;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
 }
 
-/* Кнопки */
-button, .btn {
-    background-color: #2b587a;
-    color: white;
-    padding: 8px 15px;
-    border: none;
+p {
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #3498db;
     text-decoration: none;
-    cursor: pointer;
+}
+
+a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+ 
+ul, ol {
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+body {
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.btn {
     display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
 }
 
-.btn-exit {
-    background-color: #a33;
-    color: white;
-    padding: 8px 15px;
-    text-decoration: none;
-    margin-left: 10px;
+.btn-primary {
+    background-color: #3498db;
+    color: #f5f5f5;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.btn-secondary {
+    background-color: beige;
+    color: #f5f5f5;
+}
+
+.btn-secondary:hover {
+    background-color: darkgray;
 }
